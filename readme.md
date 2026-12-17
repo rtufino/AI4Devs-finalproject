@@ -25,7 +25,7 @@ Aplicación web que centraliza la operación de los laboratorios y del Centro de
 [COMPLETAR: URL de despliegue o "pendiente" en la Entrega 1]
 
 ### 0.5. URL o archivo comprimido del repositorio
-[COMPLETAR: URL del repositorio en GitHub]
+https://github.com/rtufino/AI4Devs-finalproject
 
 ---
 
